@@ -1,0 +1,53 @@
+# GCC Islamic Bank Forecasting - Fixed Requirements
+# Compatible with Python 3.10 and RTX 3050 with CUDA 12.1
+# Last updated: October 31, 2025
+
+# Core Data Science & ML Libraries
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+scipy==1.11.1
+
+# NOTE: PyTorch MUST be installed separately with CUDA 12.1 support
+# DO NOT include torch here - install separately with:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+# Time Series & Statistical Models
+statsmodels==0.14.0
+pmdarima==2.0.4
+
+# Visualization Libraries
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.16.1
+
+# Jupyter & Notebook Support
+jupyter==1.0.0
+ipython==8.14.0
+ipykernel==6.25.1
+ipywidgets==8.1.0
+
+# Date & Calendar Utilities
+python-dateutil==2.8.2
+hijri-converter==2.3.1
+
+# Data Processing & Utilities
+tqdm==4.66.1
+python-dotenv==1.0.0
+
+# Model Persistence & Serialization
+joblib==1.3.1
+
+# Development Tools (Optional)
+black==23.9.1
+flake8==6.0.0
+pylint==2.17.5
+
+# Optional: For advanced calibration techniques
+scikit-optimize==0.9.0
+
+# REMOVED problematic packages:
+# - scikit-metrics==0.1.4 (doesn't exist, replaced with scikit-learn metrics)
+# - pickle-mixin (not needed, Python 3 includes pickle)
+# - py-cpuinfo (optional, not critical)
+# - torch, torchvision, torchaudio (install separately with CUDA support)

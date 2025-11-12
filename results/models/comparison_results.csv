@@ -1,0 +1,6 @@
+Model,RMSE (No Feat),RMSE (With Feat),RMSE Change,MAE (No Feat),MAE (With Feat),MAE Change,MAPE (No Feat),MAPE (With Feat),MAPE Change
+ARIMA,$3.62,$3.62,+0.00%,$1.89,$1.89,+0.00%,35.81%,35.81%,+0.00%
+Base LSTM,$0.17,$0.16,+6.40%,$0.12,$0.11,+5.39%,inf%,inf%,+nan%
+Attention LSTM,$0.17,$0.16,+4.93%,$0.12,$0.11,+6.92%,inf%,inf%,+nan%
+Weighted LSTM,$0.17,$0.17,-5.56%,$0.12,$0.13,-6.39%,inf%,inf%,+nan%
+Quantile LSTM,$0.15,$0.16,-2.99%,$0.11,$0.11,-5.53%,inf%,inf%,+nan%

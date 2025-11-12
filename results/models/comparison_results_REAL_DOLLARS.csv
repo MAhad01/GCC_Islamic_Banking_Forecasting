@@ -1,0 +1,6 @@
+Model,RMSE_NoTech_USD,RMSE_WithTech_USD,RMSE_Improvement_%,MAE_NoTech_USD,MAE_WithTech_USD,MAE_Improvement_%,MAPE_NoTech_%,MAPE_WithTech_%,MAPE_Improvement_%
+ARIMA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Base LSTM,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Attention LSTM,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Weighted LSTM,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Quantile LSTM,NA,NA,NA,NA,NA,NA,NA,NA,NA
