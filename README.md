@@ -323,16 +323,16 @@ QUANTILE_LSTM = {
 
 ## 📊 Visualizations
 
-The framework generates 8 publication-ready figures (300 DPI):
+The framework generates 5 figures (300 DPI):
 
-1. **Fig1_Hierarchical_Structure.png**: 3-level hierarchy diagram
-2. **Fig2_Daily_Price_Trends.png**: Price evolution for all 14 banks
-3. **Fig3_Islamic_Features_Pipeline.png**: Feature engineering workflow
-4. **Fig4_QLSTM_Architecture.png**: Quantile LSTM model architecture
-5. **Fig5_Islamic_Features_Impact.png**: RMSE change by model (+5.18% Quantile LSTM)
-6. **Fig6_Baseline_Performance.png**: Model comparison without features
-7. **Fig7_Volatility_Ramadan.png**: Ramadan vs Non-Ramadan volatility
-8. **Fig8_Example_Forecasts.png**: 4-bank forecast examples with prediction intervals
+
+1. **Fig2_Daily_Price_Trends.png**: Price evolution for all 14 banks
+2. **Fig5_Islamic_Features_Impact.png**: RMSE change by model (+5.18% Quantile LSTM)
+3. **Fig6_Baseline_Performance.png**: Model comparison without features
+4. **Fig7_Volatility_Ramadan.png**: Ramadan vs Non-Ramadan volatility
+5. **Fig8_Example_Forecasts.png**: 4-bank forecast examples with prediction intervals
+
+![Stock Price Forecasts with Prediction Intervals](results/images/Fig8_Example_Forecasts.png)
 
 ## 🛠️ Technical Details
 
